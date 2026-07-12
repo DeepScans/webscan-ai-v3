@@ -1,0 +1,8 @@
+image: "r8.im/deepscans/webscanai"
+build:
+  gpu: false
+  python_version: "3.10"
+  python_packages:
+    - "torch==2.0.1"
+    - "transformers==4.36.2"
+predict: "predict.py:Predictor"
